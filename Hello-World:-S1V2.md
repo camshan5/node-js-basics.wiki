@@ -1,5 +1,5 @@
-# Hello World
-## Section 1 Video 2
+## Hello World
+### Section 1 Video 2
 
 In this video we’ll create our first simple application to be run on the Node.js platform.
 
